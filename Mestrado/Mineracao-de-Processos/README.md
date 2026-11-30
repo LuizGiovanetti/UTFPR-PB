@@ -6,7 +6,7 @@ Este repositório contém os artefatos desenvolvidos para o trabalho final da di
 O objetivo foi analisar a trajetória clínica e logística de pacientes com suspeita ou diagnóstico de sépsis em um hospital acadêmico holandês, identificando gargalos, variantes de processo e o nível de conformidade com as diretrizes clínicas da *Surviving Sepsis Campaign*.
 
 ## Arquivos neste diretório
-- `ProcessMiningSepsis.pdf`: Artigo completo descrevendo a metodologia, os resultados e as propostas de melhoria.
+- `ProcessMiningSepsis.pdf`: Relatório completo descrevendo a metodologia, os resultados e as propostas de melhoria.
 - `Mineração de Processos Aplicada a Casos de Sépsis Hospitalar.pdf`: Slides utilizados para a apresentação do trabalho.
 - `Link do DataSet.txt` *(se estiver na pasta de reconhecimento de padrões, pode ignorar)*: Contém o link para a base de dados original.
 
