@@ -8,7 +8,7 @@ O objetivo foi analisar a trajetória clínica e logística de pacientes com sus
 ## Arquivos neste diretório
 - `ProcessMiningSepsis.pdf`: Relatório completo descrevendo a metodologia, os resultados e as propostas de melhoria.
 - `Mineração de Processos Aplicada a Casos de Sépsis Hospitalar.pdf`: Slides utilizados para a apresentação do trabalho.
-- `Link do DataSet.txt` *(se estiver na pasta de reconhecimento de padrões, pode ignorar)*: Contém o link para a base de dados original.
+- `Link do DataSet.txt`: Contém o link para a base de dados original.
 
 ## Sobre o Dataset Utilizado
 O log de eventos utilizado é o **Sepsis Cases Event Log**, de domínio público.
