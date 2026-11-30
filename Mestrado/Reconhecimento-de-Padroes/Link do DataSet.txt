@@ -1,0 +1,5 @@
+Compactei os arquivos e não consegui deixar o DataSet junto, pois o moodle alegou que não suportava por ser muito grande o tamanho, mesmo em .rar
+Por isso, estou mandando o link de onde foi retirado o DataSet:
+o DataSet utilizadofoi o ds004504
+link:
+https://openneuro.org/datasets/ds004504/versions/1.0.7
