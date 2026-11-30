@@ -1,0 +1,27 @@
+[submodule "Graduacao/Analise-de-Algoritmo"]
+	path = Graduacao/Analise-de-Algoritmo
+	url = https://github.com/LuizGiovanetti/Projeto-e-Analise-de-Algoritmo.git
+[submodule "Graduacao/Matematica-Discreta"]
+	path = Graduacao/Matematica-Discreta
+	url = https://github.com/LuizGiovanetti/Matematica-Discreta.git
+[submodule "Graduacao/POO-Java"]
+	path = Graduacao/POO-Java
+	url = https://github.com/LuizGiovanetti/Programacao-Orientada-a-Objetos-em-Java.git
+[submodule "Graduacao/Sistemas-Operacionais"]
+	path = Graduacao/Sistemas-Operacionais
+	url = https://github.com/LuizGiovanetti/Sistemas-Operacionais.git
+[submodule "Graduacao/POO"]
+	path = Graduacao/POO
+	url = https://github.com/LuizGiovanetti/Programacao-Orientada-a-Objetos.git
+[submodule "Graduacao/AED-2"]
+	path = Graduacao/AED-2
+	url = https://github.com/LuizGiovanetti/Algoritmo-e-Estrutura-de-Dados-2.git
+[submodule "Graduacao/Fundamentos-de-Programacao"]
+	path = Graduacao/Fundamentos-de-Programacao
+	url = https://github.com/LuizGiovanetti/Fundamentos-de-Programacao.git
+[submodule "Graduacao/Computacao-Paralela"]
+	path = Graduacao/Computacao-Paralela
+	url = https://github.com/LuizGiovanetti/Computa-o-Paralela-E-Distribu-da.git
+[submodule "Extensao/MiniCurso-Arduino"]
+	path = Extensao/MiniCurso-Arduino
+	url = https://github.com/LuizGiovanetti/MiniCurso-Arduino-MotorCC.git
