@@ -5,8 +5,6 @@ Este repositório contém os artefatos desenvolvidos para o trabalho final da di
 ## Sobre o Projeto
 O objetivo foi analisar a trajetória clínica e logística de pacientes com suspeita ou diagnóstico de sépsis em um hospital acadêmico holandês, identificando gargalos, variantes de processo e o nível de conformidade com as diretrizes clínicas da *Surviving Sepsis Campaign*.
 
-**Autores:** Luiz Eduardo Albano Giovanetti e Luiz Fernando Puttow Southier.
-
 ## Arquivos neste diretório
 - `ProcessMiningSepsis.pdf`: Artigo completo descrevendo a metodologia, os resultados e as propostas de melhoria.
 - `Mineração de Processos Aplicada a Casos de Sépsis Hospitalar.pdf`: Slides utilizados para a apresentação do trabalho.
