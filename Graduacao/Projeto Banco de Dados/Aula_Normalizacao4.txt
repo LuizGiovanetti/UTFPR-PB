@@ -1,0 +1,25 @@
+Normalização
+Documento (número da peça, revisão, data emissão, data revisão, protótipo/pré-lançamento/produção)
+Cliente (nome)
+Fornecedor (nome, planta)
+Processo/Operação (número da peça/processo, produto, processo, característica especial, métodos, técnica de medição, amostra tamanho/frequência, plano de reação)
+
+1FN - dados repetidos ou multivalorados devem ser desmembrados
+Plano_Processo (idplano, tipo, numero_peca, revisao, data_emissao, data_revisao, idcliente, idfornecedor)
+Clientes (idcliente, nome)
+Fornecedores (idfornecedor, nome, planta)
+Processos (idprocesso, idplano, numero, produto, processo, caracteristica_especial, metodo, tecnica_medicao, amostra_tamanho, amostra_frequencia, plano_reacao)
+
+2FN - atributos que não são chave primária devem ser diretamente dependentes da chave primária. Os atributos que não dependem diretamente de toda a chave devem ser desmembrados.
+Plano_Processo (idplano, tipo, numero_peca, revisao, data_emissao, data_revisao, idcliente, idfornecedor)
+Clientes (idcliente, nome)
+Fornecedores (idfornecedor, nome, planta)
+Processos (idprocesso, idplano, numero, produto, processo, caracteristica_especial, metodo, tecnica_medicao, amostra_tamanho, amostra_frequencia, plano_reacao)
+
+3FN - atributos que não são chave não dependem de outros atributos que não são chave. Só ficam os atributos que não são consequencia de outros atributos que não são chave.
+Plano_Processo (idplano, tipo, numero_peca, revisao, data_emissao, data_revisao, idcliente, idfornecedor)
+Clientes (idcliente, nome)
+Fornecedores (idfornecedor, nome, planta)
+Processos (idprocesso, idplano, numero, produto, processo, caracteristica_especial, metodo, tecnica_medicao, amostra_tamanho, amostra_frequencia, plano_reacao)
+
+

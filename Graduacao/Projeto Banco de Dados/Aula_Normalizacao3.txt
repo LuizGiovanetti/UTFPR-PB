@@ -1,0 +1,37 @@
+Normalização
+Número do plano de controle, tipo (protótipo, pré-lançamento, produção), data_original, data_revisao, equipe_principal, contato, telefone, aprovações (engenharia, cliente, qualidade, planta, etc.)
+Peça (número da peça, nível de alteração, nome da peça/descrição)
+Organização (planta, código, cidade, etc.)
+Processo/Operação (número processo, descrição, máquina, dispositivo, ferramentas)
+Características (número, produto, processo, classificação, especificação/tolerância, técnica de medição, amostra - tamanho, frequência, método de controle, plano de reação)
+
+1FN - dados repetidos ou multivalorados devem ser desmembrados
+Plano_Controle (idplano, tipo, data_original, data_revisao, equipe_principal, contato, telefone)
+Peca (idpeca, idplano, numero_peca, nivel_alteracao, nome, descricao)
+Organizacao (idorg, nome, planta, codigo, cidade)
+Aprovacoes (idaprovacao, idplano, tipo_aprovacao, data)
+Processos (idprocesso, idplano, numero, descricao, maquina, dispositivo, ferramenta)
+Caracteristicas (idcaract, idprocesso, numero, produto, processo, classificacao, especificacao, tecnica_medicao, amostra_tamanho, amostra_frequencia, metodo_controle, plano_reacao)
+
+2FN - atributos que não são chave primária devem ser diretamente dependentes da chave primária. Os atributos que não dependem diretamente de toda a chave devem ser desmembrados.
+Plano_Controle (idplano, tipo, data_original, data_revisao, equipe_principal, contato, telefone)
+Pecas (idpeca, idplano, numero, nivel_alteracao, nome, descricao)
+Organizacoes (idorg, nome, planta, codigo, idcidade)
+Aprovacoes (idaprovacao, idplano, tipo_aprovacao, data)
+Processos (idprocesso, idplano, numero, descricao, maquina, dispositivo, ferramenta)
+Caracteristicas (idcaract, idprocesso, numero, produto, processo, classificacao, especificacao, tecnica_medicao, amostra_tamanho, amostra_frequencia, metodo_controle, plano_reacao)
+Cidades (idcidade, descricao, idestado)
+
+3FN - atributos que não são chave não dependem de outros atributos que não são chave. Só ficam os atributos que não são consequencia de outros atributos que não são chave.
+Plano_Controle (idplano, tipo, data_original, data_revisao, equipe_principal, contato, telefone)
+Pecas (idpeca, idplano, numero, nivel_alteracao, nome, descricao)
+Organizacoes (idorg, nome, planta, codigo, idcidade)
+Aprovacoes (idaprovacao, idplano, tipo_aprovacao, data)
+Processos (idprocesso, idplano, numero, descricao, maquina, dispositivo, ferramenta)
+Caracteristicas (idcaract, idprocesso, numero, produto, processo, classificacao, especificacao, tecnica_medicao, amostra_tamanho, amostra_frequencia, metodo_controle, plano_reacao)
+Cidades (idcidade, descricao, idestado)
+Estados (idestado, sigla)
+
+
+
+
