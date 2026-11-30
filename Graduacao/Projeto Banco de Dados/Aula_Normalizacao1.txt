@@ -1,0 +1,28 @@
+Normalização
+Pedido (número do pedido, data, cliente, CPF/CNPJ, RG/INSCR, endereço, bairro, cidade, estado, CEP, telefone, celular, email, vendedor, forma_pagamento, observações, subtotal, desconto, total)
+Itens (código_produto, descrição, quantidade, valor_unitário, valor_total)
+
+1FN - dados repetidos ou multivalorados devem ser desmembrados
+Pedidos (np, data, nome_cliente, CPF_CNPJ, RG_INSC, endereço, bairro, cidade, estado, CEP, telefone, celular, email, vendedor, forma_pagamento, observações, subtotal, desconto, total_geral)
+Itens_Pedido (np, idproduto, qtde, descricao, preco_unit, total)
+
+2FN - atributos que não são chave primária devem ser diretamente dependentes da chave primária. Os atributos que não dependem diretamente de toda a chave devem ser desmembrados.
+Pedidos (np, data, idcliente, idvendedor, forma_pagamento, observacoes, subtotal, desconto, total_geral)
+Itens_Pedido (np, idproduto, qtde, preco_unit, total)
+Produtos (idproduto, descricao, preco_unit)
+Clientes (idcliente, nome, CPF_CNPJ, RG_INSC, telefone, celular, email, idendereco)
+Enderecos (idendereco, rua, numero, bairro, idcidade, cep)
+Cidades (idcidade, cidade, estado)
+Vendedores (idvendedor, nome)
+
+3FN - atributos que não são chave não dependem de outros atributos que não são chave. Só ficam os atributos que não são consequencia de outros atributos que não são chave.
+Pedidos (np, data, idcliente, idvendedor, forma_pagamento, observacoes, subtotal, desconto, total_geral)
+Itens_Pedido (np, idproduto, qtde, preco_unit, total)
+Produtos (idproduto, descricao)
+Clientes (idcliente, nome, CPF_CNPJ, RG_INSC, telefone, celular, email, idendereco)
+Enderecos (idendereco, rua, numero, idbairro, cep)
+Bairros (idbairro, descricao, idcidade)
+Cidades (idcidade, descricao, idestado)
+Estados (idestado, sigla)
+Vendedores (idvendedor, nome)
+

@@ -1,0 +1,39 @@
+Normalização
+Empresa (razão social, nome fantasia, endereço, bairro, cidade, UF, CEP, telefone, fax, email, CNPJ, IE, IM, homepage, contato)
+Quadro técnico (nome, cargo, admissão, capacitação técnica)
+Atuação (autorizada outras marcas, marcas, região de atendimento)
+Funcionários (quantidade_instalacao, quantidade_manutencao, quantidade_vendas, quantidade_outros)
+Clientes principais (nome, telefone, contato)
+
+1FN - dados repetidos ou multivalorados devem ser desmembrados
+Empresas (idempresa, razao_social, nome_fantasia, telefone, fax, email, CNPJ, IE, IM, homepage, contato, idendereco)
+Enderecos (idendereco, rua, numero, bairro, cidade, UF, CEP)
+Quadro_Tecnico (idtecnico, idempresa, nome, cargo, admissao, capacitacao)
+Atuacao (idatuacao, idempresa, autorizada_outras_marcas, regiao_atendimento)
+Marcas_Autorizadas (idatuacao, marca)
+Funcionarios_Qtd (idempresa, instalacao, manutencao, vendas, outros)
+Clientes_Principais (idcliente, idempresa, nome, telefone, contato)
+
+2FN - atributos que não são chave primária devem ser diretamente dependentes da chave primária. Os atributos que não dependem diretamente de toda a chave devem ser desmembrados.
+Empresas (idempresa, razao_social, nome_fantasia, CNPJ, IE, IM, homepage, contato, idendereco)
+Enderecos (idendereco, rua, numero, bairro, idcidade, cep)
+Cidades (idcidade, nome, idestado)
+Estados (idestado, sigla)
+Quadro_Tecnico (idtecnico, idempresa, nome, cargo, admissao, capacitacao)
+Atuacao (idatuacao, idempresa, regiao_atendimento)
+Marcas_Autorizadas (idmarca, idatuacao, descricao)
+Funcionarios_Qtd (idempresa, instalacao, manutencao, vendas, outros)
+Clientes_Principais (idcliente, idempresa, nome, telefone, contato)
+
+3FN - atributos que não são chave não dependem de outros atributos que não são chave. Só ficam os atributos que não são consequencia de outros atributos que não são chave.
+Empresas (idempresa, razao_social, nome_fantasia, CNPJ, IE, IM, homepage, contato, idendereco)
+Enderecos (idendereco, rua, numero, idbairro, cep)
+Bairros (idbairro, descricao, idcidade)
+Cidades (idcidade, descricao, idestado)
+Estados (idestado, sigla)
+Quadro_Tecnico (idtecnico, idempresa, nome, cargo, admissao, capacitacao)
+Atuacao (idatuacao, idempresa, regiao_atendimento)
+Marcas_Autorizadas (idmarca, idatuacao, descricao)
+Funcionarios_Qtd (idempresa, instalacao, manutencao, vendas, outros)
+Clientes_Principais (idcliente, idempresa, nome, telefone, contato)
+
